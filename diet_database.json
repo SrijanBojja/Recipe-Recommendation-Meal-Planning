@@ -1,0 +1,92 @@
+{
+    "morning": [
+        {
+            "name": "Oatmeal with Bananas & Honey",
+            "calories": 300
+        },
+        {
+            "name": "Scrambled Eggs with Sourdough Toast",
+            "calories": 350
+        },
+        {
+            "name": "Greek Yogurt with Berries & Walnuts",
+            "calories": 280
+        },
+        {
+            "name": "Avocado Toast with a Poached Egg",
+            "calories": 320
+        },
+        {
+            "name": "Fruit Smoothie with Protein Powder",
+            "calories": 260
+        },
+        {
+            "name": "Peanut Butter & Banana Chia Bowl",
+            "calories": 340
+        },
+        {
+            "name": "Vegetable Omelette",
+            "calories": 290
+        }
+    ],
+    "evening": [
+        {
+            "name": "Hummus with Carrot & Cucumber Sticks",
+            "calories": 150
+        },
+        {
+            "name": "Apple Slices with Almond Butter",
+            "calories": 180
+        },
+        {
+            "name": "Mixed Nuts (Almonds, Walnuts, Cashews)",
+            "calories": 200
+        },
+        {
+            "name": "Dark Chocolate & Roasted Chickpeas",
+            "calories": 170
+        },
+        {
+            "name": "Cottage Cheese with Pineapple Slices",
+            "calories": 160
+        },
+        {
+            "name": "Roasted Makhana (Foxnuts)",
+            "calories": 120
+        },
+        {
+            "name": "Whole Wheat Crackers with Guacamole",
+            "calories": 190
+        }
+    ],
+    "night": [
+        {
+            "name": "Grilled Salmon with Asparagus & Quinoa",
+            "calories": 550
+        },
+        {
+            "name": "Chickpea & Spinach Curry with Brown Rice",
+            "calories": 480
+        },
+        {
+            "name": "Grilled Chicken Breast with Sweet Potato",
+            "calories": 520
+        },
+        {
+            "name": "Tofu Stir-fry with Broccoli & Sesame Rice",
+            "calories": 450
+        },
+        {
+            "name": "Lentil Soup with a side Garden Salad",
+            "calories": 400
+        },
+        {
+            "name": "Baked Cod with Roasted Mediterranean Veggies",
+            "calories": 460
+        },
+        {
+            "name": "Quinoa Buddha Bowl with Avocado & Black Beans",
+            "calories": 500
+        }
+    ]
+}
